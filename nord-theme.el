@@ -99,7 +99,7 @@
 
 ;;;; Color Constants
 (let ((class '((class color) (min-colors 89)))
-  (nord0 (if (nord-display-truecolor-or-graphic-p) "#2E3440" nil))
+  (nord0 (if (nord-display-truecolor-or-graphic-p) "#2E3440" 'unspecified))
   (nord1 (if (nord-display-truecolor-or-graphic-p) "#3B4252" "black"))
   (nord2 (if (nord-display-truecolor-or-graphic-p) "#434C5E" "#434C5E"))
   (nord3 (if (nord-display-truecolor-or-graphic-p) "#4C566A" "brightblack"))
@@ -132,7 +132,7 @@
   (nord-variable (if (nord-display-truecolor-or-graphic-p) "#D8DEE9" "#D8DEE9"))
   (nord-region-highlight-foreground (if (or
     (string= nord-region-highlight "frost")
-    (string= nord-region-highlight "snowstorm")) "#2E3440" nil))
+    (string= nord-region-highlight "snowstorm")) "#2E3440" 'unspecified))
   (nord-region-highlight-background (if
     (string= nord-region-highlight "frost") "#88C0D0"
       (if (string= nord-region-highlight "snowstorm") "#D8DEE9" "#434C5E")))
